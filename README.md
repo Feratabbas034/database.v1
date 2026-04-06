@@ -1,11 +1,31 @@
-<div align="center">
+# JokerAPI Platformu
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+JokerAPI, metin ve dosya verilerini saklamak ve okumak için tasarlanmış, modern bir API platformudur.
 
-  <h1>Built with AI Studio</h2>
+## Özellikler
+- **Modern Dashboard:** Gerçek zamanlı istatistikler ve sistem durumu.
+- **API Anahtarları:** Güvenli erişim yönetimi.
+- **Veri Gezgini:** Saklanan verileri tarama ve silme.
+- **Sohbet Demosu:** API'yi kullanan canlı sohbet uygulaması.
+- **Yönetici Paneli:** Kullanıcı ve sistem yönetimi.
+- **Tam Mobil Uyumlu:** Her cihazda kusursuz deneyim.
+- **Türkçe Arayüz:** Tamamen yerelleştirilmiş kullanıcı deneyimi.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Kurulum
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+## Vercel'e Dağıtım
+
+Bu proje Vercel ile tam uyumludur. GitHub'a yükledikten sonra Vercel üzerinden tek tıkla dağıtabilirsiniz.
+
+[![Vercel ile Dağıt](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkullanici%2Frepo)
+
+> **Not:** Vercel'in sunucusuz (serverless) yapısı nedeniyle `db.json` dosyası kalıcı olmayabilir. Kalıcı veri saklama için Firebase veya MongoDB gibi bir veritabanı entegrasyonu önerilir.
+
+## Admin Bilgileri
+- **Kullanıcı Adı:** jokerowners
+- **Şifre:** Feratabbas034@
